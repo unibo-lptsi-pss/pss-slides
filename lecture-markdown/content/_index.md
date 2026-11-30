@@ -112,6 +112,7 @@ C.d.L. in Tecnologie dei Sistemi Informatici &nbsp;&middot;&nbsp; Indice dei con
 * [<i class="fa-solid fa-download"></i> 1. Installazione di IntelliJ Idea](lab/00-install-intellij/)
 * [<i class="fa-brands fa-java"></i> 2. Strumenti del JDK](lab/01-basic-tools/)
 * [<i class="fa-solid fa-terminal"></i> 3. Compilazione avanzata](lab/02-advanced-tooling-gradle/)
+* [<i class="fa-solid fa-code-branch"></i> 10. Sistemi di Controllo Versione](06-git/)
 
 {{% /menu-group %}}
 
