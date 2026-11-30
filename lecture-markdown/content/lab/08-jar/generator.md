@@ -18,12 +18,12 @@ aliases = ["/build-systems/"]
 
 La costruzione dei "deliverable" *è parte integrante* del processo di costruzione del software:
 
-* *compilazione* $\Leftarrow$ la conosciamo
-* *compilazione dei test* $\Leftarrow$ altro lab
-* *esecuzione dei test* $\Leftarrow$ altro lab
-* *costruzione degli artefatti "deliverable"* $\Leftarrow$ **ci occupiamo di questo**
-* *pubblicazione* $\Leftarrow$ altro corso
-* *messa in produzione* $\Leftarrow$ altro corso
+* *compilazione*
+* *compilazione dei test*
+* *esecuzione dei test*
+* *costruzione degli artefatti "deliverable"* (l'argomento di oggi)
+* *pubblicazione* (non trattata)
+* *messa in produzione* (non trattata)
 
 ```mermaid
 flowchart RL
